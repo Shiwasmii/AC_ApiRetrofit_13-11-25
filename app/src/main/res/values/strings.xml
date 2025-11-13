@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">AC_ApiRetrofit_13-11-25</string>
+    <string name="ver_guardados">Ver personajes guardados</string>
+    <string name="sin_personajes">Aún no tienes personajes guardados</string>
+</resources>
